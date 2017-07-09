@@ -1,7 +1,7 @@
 ## servlet 생성
 > java 폴더에 servlet을 추가
 
-
+{
 public class SimpleServlet extends HttpServlet {
     public SimpleServlet () {
         System.out.println("===>SimpleServlet 객체 생성");
@@ -10,6 +10,7 @@ public class SimpleServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         System.out.println("doGet()메소드 호출");
     }
+}
 }
 
 ## web.xml
