@@ -7,13 +7,9 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
-/**
- * Created by hyunwoo on 2017-07-10.
- */
-
-public class MyServlet extends HttpServlet {
-    public MyServlet() {
-        System.out.println("===>MyServlet 객체 생성");
+public class SimpleServlet extends HttpServlet {
+    public SimpleServlet () {
+        System.out.println("===>SimpleServlet 객체 생성");
     }
 
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
@@ -24,11 +20,11 @@ public class MyServlet extends HttpServlet {
 ## web.xml
 > servlet 등록
     <servlet>
-        <servlet-name>hello</servlet-name>
-        <servlet-class>HelloServlet</servlet-class>
+        <servlet-name>simple</servlet-name>
+        <servlet-class>SimpleServlet</servlet-class>
     </servlet>
 
     <servlet-mapping>
-        <servlet-name>hello</servlet-name>
-        <url-pattern>/hello.do</url-pattern>
+        <servlet-name>simple</servlet-name>
+        <url-pattern>/simple.do</url-pattern>
     </servlet-mapping>
