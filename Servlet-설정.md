@@ -31,3 +31,7 @@
         <servlet-name>simple</servlet-name>
         <url-pattern>/simple.do</url-pattern>
     </servlet-mapping>
+
+
+## 설정 확인
+Tomcat 서버 Configuration 후 http://localhost:8080/simple.do 로 연결 확인
