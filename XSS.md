@@ -23,8 +23,6 @@ DOM(Document Object Model)은 HTML, XML을 다루기 위한 프로그래밍 API�
 
 Lucy-XSS-FILTER
 
-javascript를 이용하기 때문에  javascript만 잘 사용하면 막을 수 있음.
-
 
 ### Lucy-XSS-FILTER 사용 방법
 
