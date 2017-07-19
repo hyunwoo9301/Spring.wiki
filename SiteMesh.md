@@ -13,10 +13,10 @@ https://kimpaper.github.io/2015/10/28/spring-sitemesh-setting/
 ```
 
 ```
-<decorator:head /> 적용되는 대상 페이지에서 <head> 의 내용을 가져다 붙여 줍니다.
-<page:applyDecorator name="top" /> top의 decorator를 가져와 붙여 줍니다.
-<page:applyDecorator name="left" /> left의 decorator를 가져와 붙여 줍니다.
-<decorator:body /> 적용되는 대상 페이지에서 <body> 의 내용을 가져와 붙입니다.
+<decorator:head /> 적용되는 대상 페이지에서 <head> 의 내용을 가져다 붙임
+<page:applyDecorator name="top" /> top의 decorator를 가져와 붙임
+<page:applyDecorator name="left" /> left의 decorator를 가져와 붙임
+<decorator:body /> 적용되는 대상 페이지에서 <body> 의 내용을 가져와 붙임
 ```
 
-head.jsp, body.jsp와 같이 원하는 jsp에 ```<head>``` ```<body>```를 구성하면 layout.jsp의 형식으로 출력되게 됩니다.
+head.jsp, body.jsp와 같이 원하는 jsp에 ```<head>``` ```<body>```를 구성하면 layout.jsp의 형식으로 출력
