@@ -23,7 +23,4 @@ DOM(Document Object Model)은 HTML, XML을 다루기 위한 프로그래밍 API�
 
 Lucy-XSS-FILTER
 
-
-### Lucy-XSS-FILTER 사용 방법
-
-http://madeinjeon.tistory.com/45
+사용 방법 : http://madeinjeon.tistory.com/45
