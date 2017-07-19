@@ -19,4 +19,4 @@ https://kimpaper.github.io/2015/10/28/spring-sitemesh-setting/
 <decorator:body /> 적용되는 대상 페이지에서 <body> 의 내용을 가져와 붙입니다.
 ```
 
-head.jsp, body.jsp와 같이 원하는 jsp에 <head> <body>를 구성하면 layout.jsp의 형식으로 출력되게 됩니다.
+head.jsp, body.jsp와 같이 원하는 jsp에 ```<head>``` ```<body>```를 구성하면 layout.jsp의 형식으로 출력되게 됩니다.
