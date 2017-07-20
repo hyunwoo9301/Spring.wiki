@@ -4,8 +4,12 @@
 
 출처: http://javacan.tistory.com/entry/131
 
+<br>
+
 ### xml 적용 방법
 https://kimpaper.github.io/2015/10/28/spring-sitemesh-setting/
+
+<br>
 
 ### layout 적용 방법
 ```
