@@ -1,11 +1,10 @@
 * [[Home|Home]]
-* Server
+* Spring
   * [[Spring FrameWork|Spring FrameWork]]
   * [[Spring MVC|Spring MVC]]
   * [[Spring REST|Spring REST]]
   * [[Spring Annotation|Spring Annotation]]
   * [[Maven|Maven]]
-  * [[Serialization|Serialization]]
   * [[Lombok|Lombok]]
 
 * Web
@@ -16,3 +15,6 @@
   * [[XSS|XSS]]
   * [[CSRF|CSRF]]
 
+* ETC
+  * [[Serialization|Serialization]]
+  * [[Pattern|Pattern]]
