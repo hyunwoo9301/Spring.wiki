@@ -1,5 +1,5 @@
 ### lombok이란?
-어노테이션 하나로 자동으로 바이트코드를 만들어주는 라이브러리
+애노테이션 하나로 자동으로 바이트코드를 만들어주는 라이브러리
 
 ### @Data
 * Constructor, Getter, Setter, hasCode, equals, toString 등을 자동으로 생성해주는 라이브러리
@@ -8,7 +8,7 @@
   * DataObject dataObject = DataObject.valueOf(value); 로 사용가능하다.
 
 ### @XXXXArgsConstructor
-> 생성자를 생성해주는 어노테이션
+> 생성자를 생성해주는 애노테이션
 * NoArgsConstructor
 * AllArgsConstructor
 * RequiredArgsConstructor
