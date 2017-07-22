@@ -21,3 +21,13 @@
 
 5) 도메인 계층
 * 데이터 객체
+
+### 객체 분리
+1) DAO(Data Access Object)
+* DB를 사용해 데이터를 CRUD하는 기능을 전담하는 객체
+* DAO를 통해서만 접근함으로써, 다수의 원격호출 오버헤드를 DTO나, VO를 통해 줄일 수 있다.
+
+2) DTO(Data Transfer Obejct), VO(Value Object)
+* 계층간 데이터 교환을 위한 순수한 데이터 객체
+* 그 속성에 접근하기 위한 getter와 setter만 가지고 있는 클래스
+
