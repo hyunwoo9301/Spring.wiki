@@ -1,5 +1,3 @@
-### 기본 설정
-
 * Server
   * [[Maven|Maven]]
   * [[Servlet|Servlet]]
