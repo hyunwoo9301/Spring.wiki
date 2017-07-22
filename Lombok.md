@@ -7,10 +7,10 @@
   * final 변수는 필수 생성자에 포함된다. 하지만 new로는 초기화할 수 없다.
   * DataObject dataObject = DataObject.valueOf(value); 로 사용가능하다.
 
-### XXXXArgsConstructor
+### @XXXXArgsConstructor
 > 생성자를 생성해주는 어노테이션
 * NoArgsConstructor
 * AllArgsConstructor
 * RequiredArgsConstructor
 
-### Getter, Setter
+### @Getter, @Setter
