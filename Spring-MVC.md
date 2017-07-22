@@ -12,8 +12,7 @@
 
 DispatcherServlet 설정방법은 아래와 같다.
 1) Spring에서 제공하는 Servlet 사용
-* web.xml
-  * ContextLoaderListener 및 ContextConfigLocation 등록
+* web.xml - ContextLoaderListener 및 ContextConfigLocation 등록
 ```
 <listener>
         <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
@@ -28,15 +27,14 @@ DispatcherServlet 설정방법은 아래와 같다.
         </init-param>
     </servlet>
 ```
-* servlet.xml
-  * 사용자 요청을 처리할 Controller 등록
+* servlet.xml - 사용자 요청을 처리할 Controller, 사용자에게 보여줄 화면을 찾는 [ViewResolver](http://isstory83.tistory.com/117)
+
 ```
 <context:component-scan base-package="[package-name]" use-default-filters="false">
         <context:include-filter type="annotation" expression="org.springframework.stereotype.Controller"/>
 </context:component-scan>
 ```
-  * 사용자에게 보여줄 화면을 찾는 [ViewResolver](http://isstory83.tistory.com/117)
-```
+  * ```
 <bean id="jspViewResolver" class="org.springframework.web.servlet.view.UrlBasedViewResolver">
         <property name="viewClass" value="org.springframework.web.servlet.view.JstlView"/> <!--JSTL 사용-->
         <property name="prefix" value="/WEB-INF/view/"/>
