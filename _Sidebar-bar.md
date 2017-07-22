@@ -1,7 +1,7 @@
 * [[Home|Home]]
 * Server
   * [[Maven|Maven]]
-  * [[Servlet|Servlet]]
+  * [[Custom Servlet|Custom Servlet]]
   * [[CSRF|CSRF]]
 
 * Web
