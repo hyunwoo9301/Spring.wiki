@@ -13,8 +13,11 @@
 DispatcherServlet 설정방법은 아래와 같다.
 1) Spring에서 제공하는 Servlet 사용
 * web.xml
+> 스프링에서는 설정파일을 xml로 작성한다.
   * ContextLoaderListener 등록
+> 스프링에서 설정파일을 읽기 위해서 ContextLoaderListener가 필요하다. 
   * ContextConfigLocation 등록
+> ContextLoaderListener가 읽을 설정파일의 위치를 ContextConfigLocation에 지정한다.
 ```
 <listener>
         <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
