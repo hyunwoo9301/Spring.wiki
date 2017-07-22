@@ -17,10 +17,13 @@
 * 개발자가 컨트롤 불가능한 외부 라이브러리들을 Bean으로 등록할 때 사용
 * @Bean은 반환하는 객체를 Bean으로 등록
 
-@ResponseMapping
-@RequestMapping
-@ResponseBody
-@RequestBody
-@ResponseHeader
-@RequestHeader
+### @RequestMapping
+* HTTP 요청에 specific한 Handler 클래스나 메소드를 매핑
 
+### @RequestBody
+* Spring MVC에서 클라이언트에서 전송한 JSON/XML 데이터를 객체로 변환해서 받을 수 있는 기능
+* HTTP 요청 BODY를 객체로 변환
+
+### @ResponseBody
+* 객체를 JSON/XML 형식으로 변환해서 전송할 수 있는 기능
+* 객체를 HTTP 응답 BODY로 변환
