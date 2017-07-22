@@ -24,4 +24,6 @@ Spring에서 제공하는 HttpEntity는 http 프로토콜을 이용하는 통신
 * ResponseEntity: HttpEntity를 상속받아 statusCode(HttpStatus)를 추가한 클래스
 * RequestEntity: HttpEntity를 상속받아 HttpMethod(GET, POST, PUT, DELETE 등)와 uri를 추가한 클래스
 
-
+### @RestController
+* 객체를 간단히 JSON/XML 타입으로 반환하는 REST 서비스를 위한 컨트롤러
+* @ResponseBody 없이도 컨트롤러를 통해 반환되는 Http Response가 자동으로 JSON으로 변환된다.
