@@ -13,14 +13,12 @@
 DispatcherServlet 설정방법은 아래와 같다.
 1) Spring에서 제공하는 Servlet 사용
 * web.xml
-  * ContextLoaderListener 등록
+  * ContextLoaderListener 및 ContextConfigLocation 등록
 ```
 <listener>
         <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 </listener>
-```
-  * ContextConfigLocation 등록
-```
+
 <servlet>
         <servlet-name>audio-admin</servlet-name>
         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
