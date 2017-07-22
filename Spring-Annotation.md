@@ -1,5 +1,5 @@
 ### Annotation
-* 스프링은 classpath scanning을 통해 스테레오타입의 클래스들을 탐지하여, 자동적으로 후보 컴포넌트들을 등록되게 한다.
+* 스프링은 classpath scanning을 통해 스테레오타입의 클래스들을 탐지, 자동적으로 후보 컴포넌트들을 등록한다.
 * 기본적으로 @Component, @Repository, @Service, @Controller의 클래스들만 후보 컴포넌트로 탐지된다. 
 * component-scan 요소의 include-filter나 exclude-filter를 추가하여 필터를 커스터마이징 한다.
 
