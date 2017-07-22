@@ -1,7 +1,11 @@
 ### 기본 설정
-* [[Maven|Maven]]
-* [[Servlet|Servlet]]
-* [[CSRF|CSRF]]
+
+* Server
+  * [[Maven|Maven]]
+  * [[Servlet|Servlet]]
+  * [[CSRF|CSRF]]
+
+* Web
 * [[JSTL|JSTL]]
-* [[XSS|XSS]]
 * [[SiteMesh|SiteMesh]]
+* [[XSS|XSS]]
