@@ -6,6 +6,6 @@
   * [[CSRF|CSRF]]
 
 * Web
-* [[JSTL|JSTL]]
-* [[SiteMesh|SiteMesh]]
-* [[XSS|XSS]]
+  * [[JSTL|JSTL]]
+  * [[SiteMesh|SiteMesh]]
+  * [[XSS|XSS]]
