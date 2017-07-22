@@ -27,7 +27,17 @@
 * DB를 사용해 데이터를 CRUD하는 기능을 전담하는 객체
 * DAO를 통해서만 접근함으로써, 다수의 원격호출 오버헤드를 DTO나, VO를 통해 줄일 수 있다.
 
-2) DTO(Data Transfer Obejct), VO(Value Object)
+2) POJO(Plain Old Java Object)
 * 계층간 데이터 교환을 위한 순수한 데이터 객체
 * 그 속성에 접근하기 위한 getter와 setter만 가지고 있는 클래스
+* DTO(Data Transfer Obejct) vs VO(Value Object)
+  * VO - 값이 같으면 같은 오브젝트로 취급
+  * DTO - 다른 오브젝트라면 값이 같더라도 다르게 취급
+
+3) BO
+* 비즈니스 로직을 담당
+* 비즈니스 수행을 위해 DAO 메소드를 호출함
+
+4) Bean
+* 스프링이 초기화시에 객체를 생성해서 컨테이너에 등록하고, 사용자 요청에 따라 그 라이프사이클이 관리되는 모든 객체
 
