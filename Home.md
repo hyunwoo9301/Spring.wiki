@@ -1,6 +1,8 @@
 ### 개발 환경
 
 * Intellij IDEA
+  * lombok plugin
+  * iBatis/myBatis mini plugin
 
 * Spring 4.3.9 RELEASE
 
@@ -17,4 +19,5 @@
 * Chrome Postman
 
 * Fiddler 4.0
+
 
