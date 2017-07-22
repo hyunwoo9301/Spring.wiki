@@ -1,3 +1,9 @@
+## REST
+MVC 컨트롤러와 REST 컨트롤러의 주요 차이점은 HTTP 응답 바디가 생성되는 방식이다. 
+* MVC 컨트롤러는 View 기술을 사용하지만, RESTful 웹 서비스 컨트롤러는 객체를 반환하기 만하면 객체 데이터는 JSON / XML 형식의 HTTP 응답에 직접 작성되게 됩니다.
+Spring 에서 restful 하게 작성하기 위해 @Controller 내에 @ResponseBody 사용하거나 혹은 @RestController 을 사용할 수 있습니다.
+
+
 ### RestTemplate
 Spring에서 제공하는 HTTP Request 요청을 처리할 수 있게 설계된 모듈이다.
 * REST 요청에 최적화 되어 있으나, JSON 타입의 API요청이 아닌 경우에도 사용가능하다.
