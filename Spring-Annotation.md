@@ -27,3 +27,6 @@
 ### @ResponseBody
 * 객체를 JSON/XML 형식으로 변환해서 전송할 수 있는 기능
 * 객체를 HTTP 응답 BODY로 변환
+
+### @Valid, BindingResult
+
