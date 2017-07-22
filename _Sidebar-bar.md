@@ -5,11 +5,14 @@
   * [[Spring REST|Spring REST]]
   * [[Spring Annotation|Spring Annotation]]
   * [[Maven|Maven]]
-  * [[Custom Servlet|Custom Servlet]]
-  * [[CSRF|CSRF]]
+  * [[Serialization|Serialization]]
   * [[Lombok|Lombok]]
 
 * Web
   * [[JSTL|JSTL]]
   * [[SiteMesh|SiteMesh]]
+
+* Security
   * [[XSS|XSS]]
+  * [[CSRF|CSRF]]
+
