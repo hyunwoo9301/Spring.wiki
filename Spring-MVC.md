@@ -8,9 +8,7 @@
 6) DispatcherServlet은 클라이언트에 View를 응답
 
 ### DispatcherServlet
-클라이언트의 요청을 받아 요청을 처리할 컨트롤러에 처리를 위임, 컨트롤러의 처리 결과를 클라이언트에 제공한다.
-
-DispatcherServlet 설정방법은 아래와 같다.
+클라이언트의 요청을 받아 요청을 처리할 컨트롤러에 처리를 위임, 컨트롤러의 처리 결과를 클라이언트에 제공한다. DispatcherServlet 설정방법은 아래와 같다.
 1) Spring에서 제공하는 Servlet 사용
 * web.xml
 > 스프링에서는 설정파일을 xml로 작성한다.
