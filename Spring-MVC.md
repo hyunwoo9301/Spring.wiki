@@ -31,7 +31,7 @@
         </init-param>
 </servlet>
 ```
-* servlet.xml
+* dispatcher-servlet.xml
   * 사용자 요청을 처리할 Controller
   * 사용자에게 보여줄 화면을 찾는 [ViewResolver](http://isstory83.tistory.com/117)
 ```
