@@ -23,11 +23,11 @@
 </listener>
 
 <servlet>
-        <servlet-name>sample</servlet-name>
+        <servlet-name>[servlet-name]</servlet-name>
         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
         <init-param>
             <param-name>contextConfigLocation</param-name>
-            <param-value>/WEB-INF/servlet.xml</param-value>
+            <param-value>/WEB-INF/applicationContext.xml</param-value>
         </init-param>
 </servlet>
 ```
@@ -35,9 +35,8 @@
   * 사용자 요청을 처리할 Controller
   * 사용자에게 보여줄 화면을 찾는 [ViewResolver](http://isstory83.tistory.com/117)
 ```
-<context:component-scan base-package="[package-name]" use-default-filters="false">
-        <context:include-filter type="annotation" expression="org.springframework.stereotype.Controller"/>
-</context:component-scan>
+<mvc:annotation-driven></mvc:annotation-driven>
+<context:component-scan base-package="[package-name]"/>
 ```
 ```
 <bean id="jspViewResolver" class="org.springframework.web.servlet.view.UrlBasedViewResolver">
