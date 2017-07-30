@@ -23,7 +23,7 @@
 </listener>
 
 <servlet>
-        <servlet-name>admin</servlet-name>
+        <servlet-name>sample</servlet-name>
         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
         <init-param>
             <param-name>contextConfigLocation</param-name>
