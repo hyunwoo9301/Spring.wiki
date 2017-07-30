@@ -29,7 +29,7 @@
             <param-name>contextConfigLocation</param-name>
             <param-value>/WEB-INF/servlet.xml</param-value>
         </init-param>
-    </servlet>
+</servlet>
 ```
 * servlet.xml
   * 사용자 요청을 처리할 Controller
