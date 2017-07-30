@@ -23,7 +23,7 @@
 </listener>
 
 <servlet>
-        <servlet-name>audio-admin</servlet-name>
+        <servlet-name>admin</servlet-name>
         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
         <init-param>
             <param-name>contextConfigLocation</param-name>
