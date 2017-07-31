@@ -12,9 +12,21 @@
   * Response - 캐시하고 있으나 유효성 검사를 강제함
 
 ### 정적 데이터
+정적데이터(js, css, image 등)은 응답 헤더에 Last-Modified를 가지고 있어 캐시할 수 있음
+* Apache에서 캐시할 수 있음
+* Spring에서 캐시하기 위해서는 Servlet Context 파일에 <mvc:resources>를 통해 지정
+```
+<mvc:resources mapping="/js/**" location="/js/" cache-period="86400"/>
+<mvc:resources mapping="/style/**" location="/style/" cache-period="86400"/>
+<mvc:resources mapping="/image/**" location="/image/" cache-period="31556926"/>
+```
+* cache-period
+  * Specifies the cache period for the resources served by this resource handler, in seconds.
+  * The default is to not send any cache headers but rather to rely on last-modified timestamps only.
+  * Set this to 0 in order to send cache headers that prevent caching, or to a positive number of seconds in order to send cache headers with the given max-age value.
 
 ### 동적 데이터
-PHP, ASP, JSP등 동적으로 생성된 컨텐츠는 Last-Modified, Cache-Control 등의 정보가 없음
+PHP, ASP, JSP등 동적으로 생성된 컨텐츠는 Last-Modified, Cache-Control 등의 정보가 없어 손쉽게 캐시할 수 없음
 
 ### 참고
 * http://kdarkdev.tistory.com/285
