@@ -54,4 +54,6 @@ PHP, ASP, JSP등 동적으로 생성된 컨텐츠는 Last-Modified, Cache-Contro
 * http://jongpak.com/prob/post/123
 * http://yangyag.tistory.com/231
 * http://www.javajigi.net/pages/viewpage.action?pageId=287244298
-* https://code.tutsplus.com/ko/tutorials/android-from-scratch-using-rest-apis--cms-27117
+
+### 별도
+[안드로이드에서 캐시 제어](https://code.tutsplus.com/ko/tutorials/android-from-scratch-using-rest-apis--cms-27117)
