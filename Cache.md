@@ -28,7 +28,30 @@
 ### 동적 데이터
 PHP, ASP, JSP등 동적으로 생성된 컨텐츠는 Last-Modified, Cache-Control 등의 정보가 없어 손쉽게 캐시할 수 없음
 
+### 스프링에서 캐시 제어
+스프링에서 캐시를 제어하기 위해서는 Servlet Context 파일에 WebContentInterceptor를 설정해야 한다
+* /api 이하 cache, 사진은 예외적으로 24시간 동안 cache
+```
+<mvc:interceptors>
+     <mvc:interceptor>
+          <mvc:mapping path="/api/**/*"/>
+          <bean class="org.springframework.web.servlet.mvc.WebContentInterceptor">
+               <property name="cacheSeconds" value="0"/>
+               <property name="cacheMappings">
+                   <props>
+                      <prop key="/api/photo/**">86400</prop>
+                   </props>
+               </property>
+           </bean>
+     </mvc:interceptor>
+</mvc-interceptors>
+```
+* Controller에 Cache를 설정하는 방법 [Spring MVC Cache Control](https://github.com/foo4u/spring-mvc-cache-control)
+
 ### 참고
+* http://www.letmecompile.com/http-cache-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC/
 * http://kdarkdev.tistory.com/285
 * http://jongpak.com/prob/post/123
-* http://www.letmecompile.com/http-cache-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC/
+* http://yangyag.tistory.com/231
+* http://www.javajigi.net/pages/viewpage.action?pageId=287244298
+* https://code.tutsplus.com/ko/tutorials/android-from-scratch-using-rest-apis--cms-27117
