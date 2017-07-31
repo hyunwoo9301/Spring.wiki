@@ -4,3 +4,19 @@
 * 캐시된 데이터의 만료일자(expire)/만료시간(max-age)가 남은 경우 최신상태로 간주
 * 캐시가 최신이 아닐 경우 유효성 검사를 요청, 304 리턴시 만료일자/시간을 업데이트
 
+### cache-control: no-store vs no-cache
+> 응답 헤더의 캐시 지시자는 cache-control을 사용(pragma, expires는 호환, 싱크 문제가 있음)
+* no-store: 요청이나 응답을 저장하지 않음
+* no-cache
+  * Request - 프록시를 거쳐 실 서버까지 도달하게 함
+  * Response - 캐시하고 있으나 유효성 검사를 강제함
+
+### 정적 데이터
+
+### 동적 데이터
+PHP, ASP, JSP등 동적으로 생성된 컨텐츠는 Last-Modified, Cache-Control 등의 정보가 없음
+
+### 참고
+* http://kdarkdev.tistory.com/285
+* http://jongpak.com/prob/post/123
+* http://www.letmecompile.com/http-cache-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC/
